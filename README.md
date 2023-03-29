@@ -1,3 +1,5 @@
+<h2>The official repo is now <a href="https://github.com/MaterialDesigner/JorG">github.com/MaterialDesigner/JorG</a>.</h2>
+
 <p align="center"><img src="doc/JorG.png"></p>
 <p>JorGπ (<em>Georgie Pie</em>) is an automatic scheme of mapping an ab-initio system (so far using VASP) onto the Heisenberg model.</p>
 
